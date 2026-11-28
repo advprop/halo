@@ -1,4 +1,4 @@
-# Halo Competition — advprop
+# Halo Competition: submissions of advprop
 
 This branch is written by the Halo Competition bot. Changes made here by anyone else are overwritten.
 
@@ -17,14 +17,17 @@ This branch is written by the Halo Competition bot. Changes made here by anyone 
 | [S-HALO-20261128T124950Z-d6f0af9](submissions/S-HALO-20261128T124950Z-d6f0af9.md) | opt-gemma | 2026-11-28T12:49:50Z | `d6f0af97f51c` | received | pending |  |
 | [S-HALO-20261128T125059Z-8e3b69f](submissions/S-HALO-20261128T125059Z-8e3b69f.md) | opt-gemma | 2026-11-28T12:50:59Z | `8e3b69ff0a26` | received | pending |  |
 | [S-HALO-20261128T125119Z-090ab75](submissions/S-HALO-20261128T125119Z-090ab75.md) | opt-gemma | 2026-11-28T12:51:19Z | `090ab753fbae` | received | pending |  |
-| [S-HALO-20261128T125138Z-2e2b6d9](submissions/S-HALO-20261128T125138Z-2e2b6d9.md) | opt-gemma | 2026-11-28T12:51:38Z | `2e2b6d90ac7a` | received | pending | yes |
+| [S-HALO-20261128T125138Z-2e2b6d9](submissions/S-HALO-20261128T125138Z-2e2b6d9.md) | opt-gemma | 2026-11-28T12:51:38Z | `2e2b6d90ac7a` | received | pending |  |
 | [S-HALO-20261128T125212Z-dc90cc3](submissions/S-HALO-20261128T125212Z-dc90cc3.md) | ft-gemma | 2026-11-28T12:52:12Z | `dc90cc30a904` | received | pending |  |
 | [S-HALO-20261128T125317Z-6d9b303](submissions/S-HALO-20261128T125317Z-6d9b303.md) | ft-gemma | 2026-11-28T12:53:17Z | `6d9b303409eb` | received | pending | yes |
+| [S-HALO-20261128T133316Z-73d7624](submissions/S-HALO-20261128T133316Z-73d7624.md) | opt-gemma | 2026-11-28T13:33:16Z | `73d7624f64e1` | received | pending | yes |
 
-- **Received** is the time the submission reached White Circle. It decides who was first with a method.
-- **Judged for places**: one submission per track counts, the last one the participant marked for final
-  review, and with none marked, the last one submitted.
-- **Commit** is the commit of the participant's private repository that is judged. The code stays private
-  until the competition closes and is then published under the same hash.
-- **Score** is measured by White Circle. `receipts/` and `results/` hold the signed records;
-  they are signed with the Ed25519 key `mw3vfmxtWr+3aHK8dWt2GHZquqyR2WfjLclq8mcUvjc=`.
+**How to read the table**
+
+- Received: when the submission reached White Circle. It decides who was first with a method.
+- Judged for places: one submission per track counts. It is the last one the participant marked
+  for final review. With none marked, it is the last one submitted.
+- Commit: the commit of the participant's private repository that was submitted. The code stays
+  private until the competition closes. Then it is published under the same hash.
+- Score: measured by White Circle.
+- Signed records: in `receipts/` and `results/`, signed with the Ed25519 key `mw3vfmxtWr+3aHK8dWt2GHZquqyR2WfjLclq8mcUvjc=`.
