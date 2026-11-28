@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "schema": 1,
+    "id": "S-HALO-20261128T125138Z-2e2b6d9",
+    "participant": "advprop",
+    "participant_id": 74115739,
+    "track": "opt-gemma",
+    "commit": "2e2b6d90ac7ab3007c224ec32b866f0c1e78db39",
+    "tree": "5d6eead8690aca77c1a1fa8e8f57f9a0c227cfb5",
+    "base_commit": "5e939deddd30733cd7e0066e5508ccc90d8e9f99",
+    "bundle_sha256": "ba63f8a466ed6f491f13e1b1482f123a72dc93ae371f97d09ccc069eac175ce9",
+    "diff_sha256": "928a408629c2fed5d97bc5e70d5b0d45e00672d7aefcc0e7ffe99381e2ef7269",
+    "source_sha256": "c311abdb57b67986d0811d78fa5343f50221e4e66cb3d1c2ba57efe1af4a4ea8",
+    "received_at": "2026-11-28T12:51:38Z"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "value": "2OrizFJuOkwh6z8uJJISvd24QFaOCjPv91NyyRKgFagEy8b2Ya7ShJkoekE7oygW2+NKcjGUJzAhfrgUUoEWAA==",
+    "key": "mw3vfmxtWr+3aHK8dWt2GHZquqyR2WfjLclq8mcUvjc=",
+    "signed": "payload as JSON with sorted keys and no whitespace"
+  }
+}
