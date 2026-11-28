@@ -18,7 +18,8 @@ This branch is written by the Halo Competition bot. Changes made here by anyone 
 | [S-HALO-20261128T125059Z-8e3b69f](submissions/S-HALO-20261128T125059Z-8e3b69f.md) | opt-gemma | 2026-11-28T12:50:59Z | `8e3b69ff0a26` | received | pending |  |
 | [S-HALO-20261128T125119Z-090ab75](submissions/S-HALO-20261128T125119Z-090ab75.md) | opt-gemma | 2026-11-28T12:51:19Z | `090ab753fbae` | received | pending |  |
 | [S-HALO-20261128T125138Z-2e2b6d9](submissions/S-HALO-20261128T125138Z-2e2b6d9.md) | opt-gemma | 2026-11-28T12:51:38Z | `2e2b6d90ac7a` | received | pending | yes |
-| [S-HALO-20261128T125212Z-dc90cc3](submissions/S-HALO-20261128T125212Z-dc90cc3.md) | ft-gemma | 2026-11-28T12:52:12Z | `dc90cc30a904` | received | pending | yes |
+| [S-HALO-20261128T125212Z-dc90cc3](submissions/S-HALO-20261128T125212Z-dc90cc3.md) | ft-gemma | 2026-11-28T12:52:12Z | `dc90cc30a904` | received | pending |  |
+| [S-HALO-20261128T125317Z-6d9b303](submissions/S-HALO-20261128T125317Z-6d9b303.md) | ft-gemma | 2026-11-28T12:53:17Z | `6d9b303409eb` | received | pending | yes |
 
 - **Received** is the time the submission reached White Circle. It decides who was first with a method.
 - **Judged for places**: one submission per track counts, the last one the participant marked for final
