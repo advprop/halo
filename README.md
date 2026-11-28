@@ -20,7 +20,8 @@ This branch is written by the Halo Competition bot. Changes made here by anyone 
 | [S-HALO-20261128T125138Z-2e2b6d9](submissions/S-HALO-20261128T125138Z-2e2b6d9.md) | opt-gemma | 2026-11-28T12:51:38Z | `2e2b6d90ac7a` | received | pending |  |
 | [S-HALO-20261128T125212Z-dc90cc3](submissions/S-HALO-20261128T125212Z-dc90cc3.md) | ft-gemma | 2026-11-28T12:52:12Z | `dc90cc30a904` | received | pending |  |
 | [S-HALO-20261128T125317Z-6d9b303](submissions/S-HALO-20261128T125317Z-6d9b303.md) | ft-gemma | 2026-11-28T12:53:17Z | `6d9b303409eb` | received | pending | yes |
-| [S-HALO-20261128T133316Z-73d7624](submissions/S-HALO-20261128T133316Z-73d7624.md) | opt-gemma | 2026-11-28T13:33:16Z | `73d7624f64e1` | received | pending | yes |
+| [S-HALO-20261128T133316Z-73d7624](submissions/S-HALO-20261128T133316Z-73d7624.md) | opt-gemma | 2026-11-28T13:33:16Z | `73d7624f64e1` | received | pending |  |
+| [S-HALO-20261128T134150Z-47b427d](submissions/S-HALO-20261128T134150Z-47b427d.md) | opt-gemma | 2026-11-28T13:41:50Z | `47b427db7bf9` | received | pending | yes |
 
 **How to read the table**
 
