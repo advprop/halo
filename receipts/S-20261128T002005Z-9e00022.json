@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "schema": 1,
+    "id": "S-20261128T002005Z-9e00022",
+    "participant": "advprop",
+    "participant_id": 74115739,
+    "track": "opt-gemma",
+    "commit": "9e00022e76ced2aef24b37b30e6b6a999c02ea10",
+    "tree": "bad3f3423de7eb17a3c76d0a2122e5312b84fa41",
+    "base_commit": "5e939deddd30733cd7e0066e5508ccc90d8e9f99",
+    "bundle_sha256": "469d11e21e56d8ebd9d8e03042e6c05e4d59fea794973d7db7956f1769d20fd8",
+    "diff_sha256": "ce5f762a0136706218a5befa5af6391470cb5422d2a1c8a769da73bbdb01ec7f",
+    "source_sha256": "969b48a799579f616799e2b7de3b6aed96689f73be3278125f0aa5afc0b0b5e6",
+    "received_at": "2026-11-28T00:20:05Z"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "value": "yDfMyu4JjxjXO/dgKr8Jq/8VLy2rOqLZ6xUkdDKQRswMAcO20/tVcxThKR7eyuwvg5Bb/Xvg421XhsETvFZECw==",
+    "key": "https://halo-competition-bot.wild-violet-8a55.workers.dev/api/key",
+    "signed": "payload as JSON with sorted keys and no whitespace"
+  }
+}
