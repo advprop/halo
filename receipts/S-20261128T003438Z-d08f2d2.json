@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "schema": 1,
+    "id": "S-20261128T003438Z-d08f2d2",
+    "participant": "advprop",
+    "participant_id": 74115739,
+    "track": "opt-gemma",
+    "commit": "d08f2d2d9229f79745d2f5a1801db46fb45a0ed1",
+    "tree": "bad3f3423de7eb17a3c76d0a2122e5312b84fa41",
+    "base_commit": "5e939deddd30733cd7e0066e5508ccc90d8e9f99",
+    "bundle_sha256": "ba49a4381f1971e4527041b920bf48ed4991f8f97d9eb6070b9c02af25a2476f",
+    "diff_sha256": "ce5f762a0136706218a5befa5af6391470cb5422d2a1c8a769da73bbdb01ec7f",
+    "source_sha256": "91f63384cea0036dedc7a078f774df42f487bda3d0a9378170b3b026854b751c",
+    "received_at": "2026-11-28T00:34:38Z"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "value": "bp2WEo6eANkO05yNFJ4tIK/mI3spzjcxk0iAZXSW/at9Z0RdSzYEnKOYJu/BSyYZdeGle0OCByqwkqN5OY86Aw==",
+    "key": "mw3vfmxtWr+3aHK8dWt2GHZquqyR2WfjLclq8mcUvjc=",
+    "signed": "payload as JSON with sorted keys and no whitespace"
+  }
+}
